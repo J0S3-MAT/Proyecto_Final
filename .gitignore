@@ -27,8 +27,6 @@ CMakeLists.txt.user.*
 .vscode/
 
 # 4. Binarios y ejecutables compilados
-*.exe
-*.dll
 *.so
 *.dylib
 *.a
