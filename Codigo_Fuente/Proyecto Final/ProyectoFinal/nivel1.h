@@ -30,11 +30,15 @@ private:
     bool activo = false;
     Po *personaje = nullptr;
     QElapsedTimer reloj;
+
     std::vector<PlataformaOscilante*> plataformas;
-    double tiempoJuego = 0;
-    double tiempoRestante = 15.0;
+    std::vector<QGraphicsRectItem*> trampas;
     std::vector<Flor*> flores;
     std::vector<Dumpling*> dumplings;
+
+    double tiempoJuego = 0;
+    double tiempoRestante = 15.0;
+
     QGraphicsRectItem *fondoInterfaz = nullptr;
     QGraphicsRectItem *bordeInterfaz = nullptr;
     QGraphicsSimpleTextItem *textoFlores = nullptr;
@@ -49,7 +53,7 @@ private:
     std::array<QPixmap, 4> imagenMontana;
     int fotogramaMontana = 0;
     double tiempoAnimacionMontana = 0;
-    std::vector<QGraphicsRectItem*> trampas;
+
     std::array<QPixmap, 5> imagenLava;
     int fotogramaLava = 0;
     double tiempoAnimacionLava = 0;
