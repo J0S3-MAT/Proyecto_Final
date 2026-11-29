@@ -10,5 +10,5 @@ Repositorio para el desarrollo del proyecto final.
 - [💻 Código Fuente ](Codigo_Fuente)
 - [🎮 Ejecutable ](Ejecutable)
 - [🎥 Video](https://youtu.be/7BuY0y04AFk)
-- [🎬 Video](https://www.youtube.com/watch?v=xB_F_gwXzJY)
+- [🎬 Trailer](https://www.youtube.com/watch?v=xB_F_gwXzJY)
 
